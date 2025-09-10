@@ -14,7 +14,7 @@ def countdown(seconds):
         label1.config(text=f"Time left: {seconds} sec", fg="black")
         root.after(1000, countdown, seconds-1)
     else:
-        label1.config(text="⏰ Time’s up!", fg="black")
+        label1.config(text="Time’s up!", fg="black")
         entry.config(state="disabled")   
         check_answer()                   
 
@@ -50,4 +50,5 @@ result_label = tk.Label(root, text="", font=("Arial", 14))
 result_label.pack(pady=10)
 
 root.mainloop()
+
 
