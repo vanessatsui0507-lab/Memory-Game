@@ -1,0 +1,7 @@
+[project]
+name = "memory-game"
+version = "0.1.0"
+description = "A simple memory game by vanessa"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
